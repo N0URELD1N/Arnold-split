@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>جدول Arnold Split</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f4f7fa;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    h1 {
+      background: #0077b6;
+      color: white;
+      padding: 15px 0;
+      margin: 0;
+    }
+
+    .day-buttons {
+      display: flex;
+      justify-content: center;
+      margin: 20px 0;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .day-btn {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      border: none;
+      background: #ddd;
+      color: #333;
+      font-weight: bold;
+      font-size: 14px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .day-btn.active {
+      background-color: #0077b6;
+      color: white;
+      transform: translateY(-10px) scale(1.2);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      z-index: 1;
+    }
+
+    .content {
+      display: none;
+      padding: 20px;
+      animation: fadeIn 0.5s ease-in-out;
+    }
+
+    .content.active {
+      display: block;
+    }
+
+    table {
+      width: 100%;
+      max-width: 900px;
+      margin: auto;
+      border-collapse: collapse;
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+    }
+
+    th {
+      background-color: #0077b6;
+      color: white;
+    }
+
+    a {
+      color: #5a189a;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 600px) {
+      .day-buttons {
+        flex-direction: row;
+        gap: 10px;
+      }
+
+      .day-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 12px;
+      }
+
+      table, th, td {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<h1>جدول Arnold Split 🏋️‍♂️</h1>
+
+<div class="day-buttons">
+  <button class="day-btn active" onclick="showDay(0)">يوم 1</button>
+  <button class="day-btn" onclick="showDay(1)">يوم 2</button>
+  <button class="day-btn" onclick="showDay(2)">يوم 3</button>
+  <button class="day-btn" onclick="showDay(3)">يوم 4</button>
+  <button class="day-btn" onclick="showDay(4)">يوم 5</button>
+  <button class="day-btn" onclick="showDay(5)">يوم 6</button>
+</div>
+
+<div id="day-0" class="content active">
+  <h2>اليوم 1: صدر + ظهر</h2>
+  <table>
+    <tr><th>التمرين</th><th>رابط الفيديو</th></tr>
+    <tr><td>ضغط صدر بار مستوي</td><td><a href="https://youtu.be/rT7DgCr-3pg" target="_blank">فيديو</a></td></tr>
+    <tr><td>تفتيح دامبل بنش مائل</td><td><a href="https://youtu.be/eozdVDA78K0" target="_blank">فيديو</a></td></tr>
+    <tr><td>سحب علوي قبضة عريضة</td><td><a href="https://youtu.be/CAwf7n6Luuc" target="_blank">فيديو</a></td></tr>
+    <tr><td>سحب أرضي</td><td><a href="https://youtu.be/roCP6wCXPqo" target="_blank">فيديو</a></td></tr>
+  </table>
+</div>
+
+<div id="day-1" class="content">
+  <h2>اليوم 2: أكتاف + ذراع</h2>
+  <table>
+    <tr><th>التمرين</th><th>رابط الفيديو</th></tr>
+    <tr><td>ضغط كتف بالدامبل</td><td><a href="https://youtu.be/B-aVuyhvLHU" target="_blank">فيديو</a></td></tr>
+    <tr><td>رفرفة جانبية</td><td><a href="https://youtu.be/3VcKaXpzqRo" target="_blank">فيديو</a></td></tr>
+    <tr><td>بايسبس بار</td><td><a href="https://youtu.be/kwG2ipFRgfo" target="_blank">فيديو</a></td></tr>
+    <tr><td>ترايسبس كيبل حبل</td><td><a href="https://youtu.be/2-LAMcpzODU" target="_blank">فيديو</a></td></tr>
+  </table>
+</div>
+
+<div id="day-2" class="content">
+  <h2>اليوم 3: أرجل</h2>
+  <table>
+    <tr><th>التمرين</th><th>رابط الفيديو</th></tr>
+    <tr><td>سكوات</td><td><a href="https://youtu.be/1oed-UmAxFs" target="_blank">فيديو</a></td></tr>
+    <tr><td>ليج برس</td><td><a href="https://youtu.be/IZxyjW7MPJQ" target="_blank">فيديو</a></td></tr>
+    <tr><td>رفع سمانة جالس</td><td><a href="https://youtu.be/YyvSfVjQeL0" target="_blank">فيديو</a></td></tr>
+  </table>
+</div>
+
+<div id="day-3" class="content">
+  <h2>اليوم 4: صدر + ظهر (تكرار)</h2>
+  <table>
+    <tr><th>التمرين</th><th>رابط الفيديو</th></tr>
+    <tr><td>ضغط دامبل مائل</td><td><a href="https://youtu.be/8iPEnn-ltC8" target="_blank">فيديو</a></td></tr>
+    <tr><td>تفتيح كيبل</td><td><a href="https://youtu.be/4bM4c4zxNV4" target="_blank">فيديو</a></td></tr>
+    <tr><td>تي بار رو</td><td><a href="https://youtu.be/PHa8I6CkCcE" target="_blank">فيديو</a></td></tr>
+    <tr><td>دامبل رو</td><td><a href="https://youtu.be/pYcpY20QaE8" target="_blank">فيديو</a></td></tr>
+  </table>
+</div>
+
+<div id="day-4" class="content">
+  <h2>اليوم 5: أكتاف + ذراع (تكرار)</h2>
+  <table>
+    <tr><th>التمرين</th><th>رابط الفيديو</th></tr>
+    <tr><td>ضغط كتف بار أمامي</td><td><a href="https://youtu.be/qEwKCR5JCog" target="_blank">فيديو</a></td></tr>
+    <tr><td>رفرفة خلفية</td><td><a href="https://youtu.be/F3QY5vMz_6I" target="_blank">فيديو</a></td></tr>
+    <tr><td>بايسبس دامبل تناوبي</td><td><a href="https://youtu.be/ykJmrZ5v0Oo" target="_blank">فيديو</a></td></tr>
+    <tr><td>ترايسبس دامبل خلف الرأس</td><td><a href="https://youtu.be/_gsUck-7M74" target="_blank">فيديو</a></td></tr>
+  </table>
+</div>
+
+<div id="day-5" class="content">
+  <h2>اليوم 6: أرجل + بطن</h2>
+  <table>
+    <tr><th>التمرين</th><th>رابط الفيديو</th></tr>
+    <tr><td>لانجز</td><td><a href="https://youtu.be/D7KaRcUTQeE" target="_blank">فيديو</a></td></tr>
+    <tr><td>رفع سمانة واقف</td><td><a href="https://youtu.be/-M4-G8p8fmc" target="_blank">فيديو</a></td></tr>
+    <tr><td>كابل كرنش</td><td><a href="https://youtu.be/2tP6V8G43Ek" target="_blank">فيديو</a></td></tr>
+    <tr><td>بلانك</td><td><a href="https://youtu.be/pSHjTRCQxIw" target="_blank">فيديو</a></td></tr>
+  </table>
+</div>
+
+<script>
+  function showDay(index) {
+    const buttons = document.querySelectorAll('.day-btn');
+    const contents = document.querySelectorAll('.content');
+
+    buttons.forEach((btn, i) => {
+      btn.classList.toggle('active', i === index);
+    });
+
+    contents.forEach((section, i) => {
+      section.classList.toggle('active', i === index);
+    });
+  }
+</script>
+
+
+  <footer>
+    © Noureldin - جميع الحقوق محفوظة
+  </footer>
+
+
+</body>
+</html>
